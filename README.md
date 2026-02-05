@@ -93,5 +93,5 @@ Always stop/delete services after use.
 - DevOps workflow understanding
 
 ## 👤 Author
-Shahid Ansari  
-GitHub: https://github.com/Ansari-dev-cc
+Muhammed Nashid CM
+GitHub: https://github.com/mnashidcm-pixel
